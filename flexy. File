@@ -1,0 +1,9 @@
+public class Demo {
+    public static void greet() {
+        System.out.println("Hello, welcome!");
+    }
+
+    public static void main(String[] args) {
+        greet();  // calling method
+    }
+}
